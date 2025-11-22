@@ -1,0 +1,135 @@
+[
+  {
+    "nome": "Kikongo",
+    "descricao": "Língua bantu falada pelo povo Bakongo, famosa por sua história ligada ao Reino do Kongo. Possui o Kituba (Kikongo simplificado) como uma importante língua franca.",
+    "regiao": "Norte: Zaire, Uíge, Cabinda.",
+    "link": "https://en.wikipedia.org/wiki/Kikongo_language",
+    "tags": [
+      "Bakongos",
+      "Reino_do_Kongo",
+      "Língua_Bantu",
+      "Kituba",
+      "Língua_Norte"
+    ]
+  },
+  {
+    "nome": "Umbundu",
+    "descricao": "O dialeto mais falado em Angola, língua principal dos Ovimbundos. Famoso pela sua musicalidade e pela riqueza das histórias orais passadas de geração em geração, sendo crucial para a coesão do Planalto Central.",
+    "regiao": "Planalto Central: Huambo, Benguela, Bié e parte do Kwanza Sul.",
+    "link": "https://pt.wikipedia.org/wiki/L%C3%ADngua_umbundu",
+    "tags": [
+      "Ovimbundos",
+      "Língua_Bantu",
+      "Maior_Grupo_Linguístico",
+      "Angola_Central"
+    ]
+  },
+  {
+    "nome": "Kimbundu",
+    "descricao": "Segunda língua nacional mais falada, historicamente a língua do Reino do Ndongo. Sua influência é forte no português falado em Luanda, contribuindo com muitas palavras para o calão local e a cultura urbana.",
+    "regiao": "Luanda, Malanje, Kwanza Norte, Kwanza Sul e parte do Bengo.",
+    "link": "https://pt.wikipedia.org/wiki/L%C3%ADngua_kimbundu",
+    "tags": [
+      "Ambundu",
+      "Reino_do_Ndongo",
+      "Luanda_Histórica",
+      "Bantu_Ocidental"
+    ]
+  },
+  {
+    "nome": "Cokwe",
+    "descricao": "Língua falada pelo povo Cokwe, conhecidos mundialmente pela sua arte sofisticada, especialmente as máscaras Mwana Pwo e Cihongo, usadas em rituais de iniciação e rituais de liderança.",
+    "regiao": "Lunda Norte, Lunda Sul, Moxico e fronteiras orientais de Angola.",
+    "link": "https://pt.wikipedia.org/wiki/L%C3%ADngua_cokwe",
+    "tags": [
+      "Leste_Angolano",
+      "Arte_Tradicional",
+      "Máscaras_Rituais",
+      "Reino_Lunda"
+    ]
+  },
+  {
+    "nome": "Ngangela",
+    "descricao": "Termo que agrupa vários dialetos relacionados do Leste (como Luvale e Luchazi). É crucial para o comércio e a comunicação na fronteira leste com a Zâmbia e é uma língua de grande importância transfronteiriça.",
+    "regiao": "Moxico e Kuando Kubango (Região Leste).",
+    "link": "https://pt.wikipedia.org/wiki/L%C3%ADngua_ngangela",
+    "tags": [
+      "Dialetos_Orientais",
+      "Comércio_Fronteiriço",
+      "Luvale",
+      "Luchazi"
+    ]
+  },
+  {
+    "nome": "Oshikwanyama",
+    "descricao": "Dialeto falado pelo povo Kwanyama, que atravessa a fronteira sul de Angola e Namíbia. É notável por ser uma das poucas línguas Bantu que é língua de trabalho em ambas as nações, mantendo forte coesão cultural.",
+    "regiao": "Cunene, Sul de Angola.",
+    "link": "https://pt.wikipedia.org/wiki/L%C3%ADngua_kwanyama",
+    "tags": [
+      "Fronteira_Namíbia",
+      "Kwanyama",
+      "Bantu_Austral",
+      "Cunene"
+    ]
+  },
+  {
+    "nome": "Nyaneka",
+    "descricao": "Língua dos Ovanyaneka e Ovahanda, povos com forte tradição pastoril na Huíla. O dialeto preserva estruturas sociais e rituais complexos ligados à pecuária e à identidade ancestral dos pastores.",
+    "regiao": "Huíla, Lubango e parte do Namibe.",
+    "link": "https://pt.wikipedia.org/wiki/Nyaneka",
+    "tags": [
+      "Huíla",
+      "Povos_Pastoris",
+      "Dialeto_Sulista",
+      "Ovahanda"
+    ]
+  },
+  {
+    "nome": "Ibinda (Fiote)",
+    "descricao": "Dialeto falado na região de Cabinda. Embora relacionado linguisticamente com o Kikongo, é crucialmente tratado como identidade própria devido ao enclave geográfico e às variações culturais distintas dos Bakongo do Norte.",
+    "regiao": "Cabinda (Enclave).",
+    "link": "https://pt.wikipedia.org/wiki/L%C3%ADngua_ibinda",
+    "tags": [
+      "Cabinda",
+      "Enclave_Angolano",
+      "Bakongo_do_Norte",
+      "Variação_Bantu"
+    ]
+  },
+  {
+    "nome": "Otjiherero",
+    "descricao": "Língua do povo Herero. Em Angola, está associada a grupos semi-nómadas e é famosa pelo vestuário tradicional feminino influenciado pelos colonos alemães na Namíbia, mas com adaptações angolanas únicas.",
+    "regiao": "Cunene, Sul do Namibe e Kuando Kubango.",
+    "link": "https://pt.wikipedia.org/wiki/L%C3%ADngua_herero",
+    "tags": [
+      "Herero",
+      "Nómadas",
+      "Sul_de_Angola",
+      "Vestuário_Tradicional"
+    ]
+  },
+  {
+    "nome": "Lunda",
+    "descricao": "Língua associada ao antigo e vasto Império Lunda, que dominou grande parte do Leste e Centro de África. Mantém-se como um marcador de identidade histórica e realeza, coexistindo com o Cokwe nas Lunda Sul e Norte.",
+    "regiao": "Lunda Norte e Lunda Sul.",
+    "link": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Lunda",
+    "tags": [
+      "Império_Lunda",
+      "Realeza_Histórica",
+      "Língua_Bantu",
+      "Leste_Central"
+    ]
+  },
+  {
+    "nome": "Songo (Nsongo)",
+    "descricao": "Dialeto Bantu falado por um grupo que se situa entre as grandes áreas de Kimbundu e Umbundu. É um excelente exemplo de transição linguística, combinando características fonéticas de ambos os principais grupos angolanos.",
+    "regiao": "Malanje (principalmente na fronteira com Bié e Kwanza Sul).",
+    "link": "https://en.wikipedia.org/wiki/Songo_language",
+    "tags": [
+      "Transição_Linguística",
+      "Malanje",
+      "Kwanza_Sul",
+      "Subgrupo_Bantu"
+    ]
+  }
+]
