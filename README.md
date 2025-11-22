@@ -2,7 +2,7 @@
 
 Este é um projeto de estudo desenvolvido para listar e apresentar informações sobre os diversos dialetos e línguas nacionais falados em Angola. O objetivo é criar uma interface simples e intuitiva para consultar regiões e descrições dessas línguas.
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 A aplicação web carrega dados de um arquivo JSON externo e os apresenta em uma interface amigável. O projeto conta com uma funcionalidade de busca em tempo real, permitindo que o usuário filtre os dialetos pelo nome ou região.
 
@@ -11,7 +11,7 @@ A aplicação web carrega dados de um arquivo JSON externo e os apresenta em uma
 - Exibição de nome, região de origem e breve descrição.
 - **Barra de pesquisa:** Filtra o conteúdo instantaneamente à medida que o usuário digita.
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 O projeto foi desenvolvido utilizando tecnologias nativas da web, sem o uso de frameworks externos, para focar no aprendizado de lógica de programação e manipulação do DOM.
 
@@ -20,7 +20,7 @@ O projeto foi desenvolvido utilizando tecnologias nativas da web, sem o uso de f
 - **JavaScript (ES6+):** Lógica de busca (filter) e consumo de dados (fetch API).
 - **JSON:** Estrutura de dados para armazenar as informações dos dialetos.
 
-## 📂 Estrutura dos Arquivos
+## Estrutura dos Arquivos
 
 - `index.html`: Página principal.
 - `style.css`: Folha de estilos.
